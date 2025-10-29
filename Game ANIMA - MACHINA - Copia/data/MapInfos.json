@@ -1,0 +1,7 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Sala Inicial","order":1,"parentId":0,"scrollX":819,"scrollY":448},
+{"id":2,"expanded":false,"name":"Corredor","order":2,"parentId":0,"scrollX":893.4545454545455,"scrollY":488.72727272727275},
+{"id":3,"expanded":true,"name":"Sala de Combate","order":3,"parentId":0,"scrollX":893.4545454545455,"scrollY":488.72727272727275},
+{"id":4,"expanded":true,"name":"test","order":4,"parentId":0,"scrollX":811,"scrollY":489}
+]

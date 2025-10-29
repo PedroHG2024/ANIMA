@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"Fighting_Emma","characterIndex":0,"characterName":"Walking_Emma","classId":4,"equips":[4,1,2,3,0],"faceIndex":0,"faceName":"Faces_Emma","traits":[{"code":31,"dataId":1,"value":1},{"code":43,"dataId":8,"value":1}],"initialLevel":1,"maxLevel":99,"name":"Emma","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"","characterIndex":3,"characterName":"Monster","classId":1,"equips":[0,0,0,0,0],"faceIndex":3,"faceName":"Monster","traits":[],"initialLevel":1,"maxLevel":99,"name":"Inimigo Inicial","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""}
+]
